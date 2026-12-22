@@ -30,7 +30,7 @@ einops==0.7.0
     # via ppo-trxl
 farama-notifications==0.0.4
     # via gymnasium
-filelock==3.18.0
+filelock==4.1.0
     # via torch
 fsspec==2025.5.1
     # via torch

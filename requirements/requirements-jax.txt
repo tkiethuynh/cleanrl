@@ -56,7 +56,7 @@ exceptiongroup==1.1.1
     # via pytest
 farama-notifications==0.0.4
     # via gymnasium
-filelock==3.12.0
+filelock==4.1.0
     # via
     #   huggingface-hub
     #   torch
