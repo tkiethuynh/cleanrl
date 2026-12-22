@@ -16,7 +16,7 @@ botocore==1.33.0
     #   s3transfer
 cachetools==5.3.0
     # via google-auth
-certifi==2023.5.7
+certifi==2026.10.18
     # via
     #   requests
     #   sentry-sdk
