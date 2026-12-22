@@ -36,7 +36,7 @@ fsspec==2025.5.1
     # via torch
 gitdb==4.0.12
     # via gitpython
-gitpython==3.1.44
+gitpython==3.2.1
     # via wandb
 grpcio==1.73.1
     # via tensorboard
