@@ -162,7 +162,7 @@ pettingzoo==1.18.1
     # via
     #   cleanrl
     #   supersuit
-pillow==9.5.0
+pillow==12.3.0
     # via imageio
 platformdirs==3.5.0
     # via virtualenv

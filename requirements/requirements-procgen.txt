@@ -169,7 +169,7 @@ packaging==23.1
     # via huggingface-hub
 pathtools==0.1.2
     # via wandb
-pillow==9.5.0
+pillow==12.3.0
     # via imageio
 platformdirs==3.5.0
     # via virtualenv
