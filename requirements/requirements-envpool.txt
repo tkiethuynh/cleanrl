@@ -171,7 +171,7 @@ nvidia-nvjitlink-cu12==12.6.85 ; python_full_version >= '3.9' and platform_machi
     #   nvidia-cusparse-cu12
 nvidia-nvtx-cu12==12.1.105 ; platform_machine == 'x86_64' and sys_platform == 'linux'
     # via torch
-oauthlib==3.2.2
+oauthlib==4.0.1
     # via requests-oauthlib
 opencv-python==4.7.0.72
     # via cleanrl
