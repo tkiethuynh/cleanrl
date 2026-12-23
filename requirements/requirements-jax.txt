@@ -339,7 +339,7 @@ typing-extensions==4.14.1 ; python_full_version >= '3.9'
     #   wandb
 tyro==0.5.10
     # via cleanrl
-urllib3==1.26.15
+urllib3==2.8.0
     # via
     #   google-auth
     #   requests
