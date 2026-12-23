@@ -60,7 +60,7 @@ fonttools==4.38.0
     # via matplotlib
 fsspec==2025.3.0 ; python_full_version < '3.9'
     # via torch
-fsspec==2025.5.1 ; python_full_version >= '3.9'
+fsspec==2026.6.0 ; python_full_version >= '3.9'
     # via torch
 ghp-import==2.1.0
     # via mkdocs
