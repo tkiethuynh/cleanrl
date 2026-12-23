@@ -100,7 +100,7 @@ jinja2==3.1.2
     # via torch
 joblib==1.2.0
     # via scikit-learn
-mako==1.2.4
+mako==1.4.2
     # via alembic
 markdown==3.3.7
     # via tensorboard
